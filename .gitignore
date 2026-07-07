@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+
+# Local editor and tooling state
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Dependency and build output, if this static app grows tooling later
+node_modules/
+dist/
+build/
+coverage/
